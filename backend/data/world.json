@@ -1,0 +1,94 @@
+{
+  "world": {
+    "name": "The Shattered Realm",
+    "theme": "Dark & gritty. Once prosperous, now fractured by endless wars and the silence of the gods. Magic lingers but leaves scars on the world.",
+    "tone": "Desperate, corrupt, morally gray",
+    "magic_rules": "Every spell leaves scars on the caster or the land."
+  },
+  "locations": [
+    {
+      "name": "Black Hollow",
+      "type": "City",
+      "description": "A crumbling city of refugees, thieves, and mercenaries ruled by a corrupt guild.",
+      "rumors": [
+        "The guild master pays assassins to silence dissent.",
+        "A plague festers in the slums.",
+        "A hidden shrine beneath the city whispers forbidden prayers."
+      ]
+    },
+    {
+      "name": "The Ashen Wastes",
+      "type": "Wasteland",
+      "description": "A barren battlefield haunted by the restless dead from wars long past.",
+      "rumors": [
+        "Ghostly armies march at night under a blood-red moon.",
+        "An ancient warlord’s armor lies buried beneath the ash.",
+        "Wandering scavengers trade in cursed relics."
+      ]
+    },
+    {
+      "name": "Dead Man’s Pass",
+      "type": "Mountain Pass",
+      "description": "The only trade route between east and west, shrouded in fog where caravans vanish.",
+      "rumors": [
+        "A dragon sleeps in the caves nearby.",
+        "The Crimson Fang bandits control the pass.",
+        "Merchants whisper that a darker force prowls the fog."
+      ]
+    },
+    {
+      "name": "The Broken Spire",
+      "type": "Ruined Tower",
+      "description": "A shattered tower where whispers of forbidden magic echo.",
+      "rumors": [
+        "A sorcerer still studies there, driven mad by the voices.",
+        "Those who enter never return unchanged.",
+        "The stones bleed when touched under moonlight."
+      ]
+    }
+  ],
+  "factions": [
+    {
+      "name": "The Crimson Fang",
+      "type": "Bandits",
+      "description": "Ruthless raiders who control roads and trade routes through fear.",
+      "goals": ["Plunder caravans", "Expand territory", "Rule through terror"]
+    },
+    {
+      "name": "The Hollow Crown",
+      "type": "Noble Council",
+      "description": "Scheming nobles clinging to power in the fractured capital.",
+      "goals": ["Eliminate rivals", "Control succession", "Keep the people oppressed"]
+    },
+    {
+      "name": "The Ashborn Cult",
+      "type": "Cult",
+      "description": "Fanatics who believe the gods’ silence is divine judgment.",
+      "goals": ["Spread plagues", "Destroy heretics", "Usher in 'purification'"]
+    },
+    {
+      "name": "The Black Priests",
+      "type": "Clerics",
+      "description": "Wandering priests who bless and heal, but demand terrible prices.",
+      "goals": ["Harvest souls", "Bind the desperate", "Twist faith into fear"]
+    }
+  ],
+  "story_hooks": [
+    {
+      "title": "The Vanishing Caravans",
+      "description": "Merchants hire the party to investigate why caravans disappear at Dead Man’s Pass."
+    },
+    {
+      "title": "The Price of Magic",
+      "description": "A young sorcerer fears the scars from her spells are slowly killing her."
+    },
+    {
+      "title": "The False King",
+      "description": "Rumors whisper that the rightful heir to the throne lives, but the Hollow Crown will kill anyone who seeks them."
+    },
+    {
+      "title": "The Plague at Black Hollow",
+      "description": "A sickness spreads in the city slums; whispers say the Ashborn Cult is behind it."
+    }
+  ]
+}
